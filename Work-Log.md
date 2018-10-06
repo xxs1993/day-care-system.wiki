@@ -3,7 +3,7 @@ Week1:
 
 2. CourseService 以及实现类(可以不用实现API中的方法)   肖泫杉
 
-3. StudentService 以及实现类(可以不用实现API中的方法)
+3. StudentService 以及实现类(可以不用实现API中的方法) 黃郁喬
 
 4. TeacherService 以及实现类(可以不用实现API中的方法)
 
