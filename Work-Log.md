@@ -14,4 +14,7 @@
 
 
 Week2 ：
-结对开发，两人一组。根据会议内容完善上周任务，并实现api内容
+结对开发，两人一组。
+1.按照会议讨论修改类属性以及相应方法(需要在周四晚上前完成)，CourseServiceImpl方法实现
+2.按照会议讨论修改并补全regulationUtil（建议：传入age，可以获取相应regulation 比如groupSize等参数，必要时可以新增一个实体类）；classroomServiceImpl
+3.StudentServiceImpl 和 TeacherServiceImpl
