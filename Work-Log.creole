@@ -17,7 +17,7 @@ Week2 ：
 *  结对开发，两人一组，组内工作自由分配，完成后互相检查。
 * 按照会议讨论修改类属性以及相应方法(需要在周四晚上前完成)，CourseServiceImpl方法实现
 
-* 按照会议讨论修改并补全regulationUtil（建议：传入age，可以获取相应regulation 比如groupSize等参数，必要时可以新增一个实体类）； 
+* 按照会议讨论修改并补全regulationUtil需要在周五晚之前完成（建议：传入age，可以获取相应regulation 比如groupSize等参数，必要时可以新增一个实体类）； 
   classroomServiceImpl的实现
 
 * StudentServiceImpl 和 TeacherServiceImpl的实现
