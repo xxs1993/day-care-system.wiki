@@ -10,3 +10,8 @@
 5. ClassRoomService 以及实现类(可以不用实现API中的方法) 方君怡
 
 5. 新建RegulationUtil 类在 package util 下，添加相应的参数以及方法(方法可以暂不用实现) 朱紫嫣
+
+
+
+Week2
+结对开发，两人一组。根据会议内容完善上周任务，并实现api内容
