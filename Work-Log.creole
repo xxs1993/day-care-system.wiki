@@ -20,4 +20,4 @@ Week2 ：
 * 按照会议讨论修改并补全regulationUtil需要在周五晚之前完成（建议：传入age，可以获取相应regulation 比如groupSize等参数，必要时可以新增一个实体类）； 
   classroomServiceImpl的实现
 
-* StudentServiceImpl 和 TeacherServiceImpl的实现
+* StudentServiceImpl 和 TeacherServiceImpl的实现 靳依沐 马泽华
